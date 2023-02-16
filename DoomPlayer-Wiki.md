@@ -1,7 +1,8 @@
 Welcome to the DoomPlayer wiki!
 
-## Screen shot
-### Start screen
+DoomPlayer is DOOM music, sound and game player for STM32H7B3I-DISCO and STM32F769IDISCO board. it run on top of FreeRTOS and based on LVGL GUI.
+
+## Start screen
 When powered on, SD card and SPI flash contents are checked to see if necessary images are prepared.
 
 ![initial_LVGL](https://user-images.githubusercontent.com/12758516/219273563-198b2460-797b-4026-b6d0-2897d0a2ef74.jpg)
