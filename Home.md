@@ -7,10 +7,12 @@ When powered on, SD card and SPI flash contents are checked to see if necessary 
 ![initial_LVGL](https://user-images.githubusercontent.com/12758516/219273563-198b2460-797b-4026-b6d0-2897d0a2ef74.jpg)
 
 After successful verification, game selection screen is shown. Press green button to select a game written on the SPI flash. Or, select one of games available on the SD card shown as orange button.
+
 ![startup_LVGL](https://user-images.githubusercontent.com/12758516/218339900-31bd464d-3fbf-48eb-a38c-15aa8c6d7b69.jpg)
 
 ### Game copy screen
 When orange colored SD card game has selected, necessary WAD file and configuration files are copied onto the SPI flash.
+
 ![copy_confirm](https://user-images.githubusercontent.com/12758516/219274478-3615d839-656e-4e18-8c53-1cf550cb52ff.jpg)
 ![erase_progress](https://user-images.githubusercontent.com/12758516/219274557-700e2ff5-7f62-452e-9bc7-f850f3195696.jpg)
 ![copy_progress](https://user-images.githubusercontent.com/12758516/219274602-5828cf5e-dabf-4eb9-bfe9-9d4ef47db886.jpg)
