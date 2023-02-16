@@ -1,20 +1,36 @@
 Welcome to the DoomPlayer wiki!
 
 ## Screen shot
+### Start screen
+When powered on, SD card and SPI flash contents are checked to see if necessary images are prepared.
 
+![initial_LVGL](https://user-images.githubusercontent.com/12758516/219273563-198b2460-797b-4026-b6d0-2897d0a2ef74.jpg)
+
+After successful verification, game selection screen is shown. Press green button to select a game written on the SPI flash. Or, select one of games available on the SD card shown as orange button.
 ![startup_LVGL](https://user-images.githubusercontent.com/12758516/218339900-31bd464d-3fbf-48eb-a38c-15aa8c6d7b69.jpg)
 
+### Game copy screen
+When orange colored SD card game has selected, necessary WAD file and configuration files are copied onto the SPI flash.
+![copy_confirm](https://user-images.githubusercontent.com/12758516/219274478-3615d839-656e-4e18-8c53-1cf550cb52ff.jpg)
+![erase_progress](https://user-images.githubusercontent.com/12758516/219274557-700e2ff5-7f62-452e-9bc7-f850f3195696.jpg)
+![copy_progress](https://user-images.githubusercontent.com/12758516/219274602-5828cf5e-dabf-4eb9-bfe9-9d4ef47db886.jpg)
+![reboot_confirm](https://user-images.githubusercontent.com/12758516/219274634-015e44ac-1075-4217-beae-41a116ce4c58.jpg)
+### Menu screen
 ![menu_LVGL](https://user-images.githubusercontent.com/12758516/218339982-d36f2d6b-ed95-4149-bb96-800492e0d5e5.jpg)
+
+### Music player
 
 ![music_LVGL](https://user-images.githubusercontent.com/12758516/218339999-62f67c08-b343-4a72-9c57-33ed63e5c785.jpg)
 
 ![mlist_LVGL](https://user-images.githubusercontent.com/12758516/218352616-9e09ac33-a6dc-4c89-8556-dd62db4eef01.jpg)
 
+### Sound screen
 ![sound_LVGL](https://user-images.githubusercontent.com/12758516/218340140-58879f46-37b1-4568-a8f7-49c40dc77419.jpg)
 
+### DualSense demo
 ![dual_LVGL](https://user-images.githubusercontent.com/12758516/218352569-a4860c36-be96-4891-bb75-921c8f5a769b.jpg)
 
+### DOOM Game
 ![sc004_DOOM](https://user-images.githubusercontent.com/12758516/218340020-90dcee30-518c-4d71-a515-76e0eeaa549a.jpg)
-
 
 
