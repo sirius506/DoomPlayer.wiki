@@ -19,23 +19,39 @@ When Flash game is selected, menu screen is shown on the LCD.
 
 ![menu_LVGL](https://user-images.githubusercontent.com/12758516/218339982-d36f2d6b-ed95-4149-bb96-800492e0d5e5.jpg)
 
-If DualSense controller is connected to the DISCO board, Audio select button is shown as above picture, and I2S output (audio jack on the boar) or USB audio output (audio jack on the DualSense) is selectable. When DualSense is not connected, it is assumed to use I2S audio jack on the board.
+If DualSense controller is connected to the DISCO board, Audio select button is shown as above picture -- I2S output (audio jack on the boar) or USB audio output (audio jack on the DualSense) is selectable. When DualSense is not connected, it is assumed to use I2S audio jack on the board.
+
+When USB audio output is selected, 44.1KHz music data is played at 48KHz sampling, because that's the only sampling rate supported by DualSense. So, music sounds faster.
 
 Note that audio output selection is available only first time you visited the Menu screen.
 
 # Music player
+Music player is based on LVGL's [Music player demo](https://github.com/lvgl/lvgl/tree/master/demos/music)
+You can play/pause the music and change to next/previous title. Progress bar shows current position, but seek is not supported.
+
+You can go back to menu screen by pressing HOME button even while music is being played.
 
 ![music_LVGL](https://user-images.githubusercontent.com/12758516/218339999-62f67c08-b343-4a72-9c57-33ed63e5c785.jpg)
 
+Music tile and artist name is obtained from FLAC file. If title/artist name is long and does't fit its display space, the text will be horizontally scrolled.
+
 ![mlist_LVGL](https://user-images.githubusercontent.com/12758516/218352616-9e09ac33-a6dc-4c89-8556-dd62db4eef01.jpg)
 
-# Sound screen
+# Sound player
+Sound player shows available SFX sounds of the game. You can freely select the sound from the list, and its wave form is shown on the LCD.
+
 ![sound_LVGL](https://user-images.githubusercontent.com/12758516/218340140-58879f46-37b1-4568-a8f7-49c40dc77419.jpg)
 
 # DualSense demo
+
+This simple demo shows your operation of buttons and sticks of the DualSense.
+
 ![dual_LVGL](https://user-images.githubusercontent.com/12758516/218352569-a4860c36-be96-4891-bb75-921c8f5a769b.jpg)
 
 # DOOM Game
+
+Starts selected DOOM game. When quit from the game, system always restarts.
+
 ![sc004_DOOM](https://user-images.githubusercontent.com/12758516/218340020-90dcee30-518c-4d71-a515-76e0eeaa549a.jpg)
 
 
