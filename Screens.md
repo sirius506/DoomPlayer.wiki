@@ -38,7 +38,7 @@ Music tile and artist name is obtained from FLAC file. If title/artist name is l
 ![mlist_LVGL](https://user-images.githubusercontent.com/12758516/218352616-9e09ac33-a6dc-4c89-8556-dd62db4eef01.jpg)
 
 # Sound player
-Sound player shows available SFX sounds of the game. You can freely select the sound from the list, and its wave form is shown on the LCD.
+Sound player shows available SFX sounds in the game. You can freely select the sound from the list, and its wave form is shown on the LCD.
 
 ![sound_LVGL](https://user-images.githubusercontent.com/12758516/218340140-58879f46-37b1-4568-a8f7-49c40dc77419.jpg)
 
@@ -53,5 +53,17 @@ This simple demo shows your operation of buttons and sticks of the DualSense.
 Starts selected DOOM game. When quit from the game, system always restarts.
 
 ![sc004_DOOM](https://user-images.githubusercontent.com/12758516/218340020-90dcee30-518c-4d71-a515-76e0eeaa549a.jpg)
+![sc000_DOOM](https://user-images.githubusercontent.com/12758516/219933290-14dd3c8d-68b3-461a-a64f-744587703896.jpg)
+![enemy_DOOM](https://user-images.githubusercontent.com/12758516/219933218-22ff42df-c54a-4f2e-b2bd-c0e85614c632.jpg)
 
+While game is active, touching center of the screen will bring up _cheat code button_.
+![cheatbutton_DOOM](https://user-images.githubusercontent.com/12758516/219933226-064828ea-6925-4823-b3d4-ef24d630e6e1.jpg)
+
+Similarly, long touch brings up _keyboard_ to enter [cheat code](https://doom.fandom.com/wiki/Doom_Cheat_Codes).
+![cheatkbd_DOOM](https://user-ima
+![menu_doom](https://user-images.githubusercontent.com/12758516/219933239-c6c0672d-9c43-43b6-be62-73abf959c4aa.jpg)
+ges.githubusercontent.com/12758516/219933229-0f779f8a-9e6b-47b9-aecf-9656f8fbb726.jpg)
+
+![finished_DOOM](https://user-images.githubusercontent.com/12758516/219933248-0f8effb7-8af5-41a0-9f77-c49f2a3cb815.jpg)
+![enddom_LVGL](https://user-images.githubusercontent.com/12758516/219933256-f90831aa-2682-4775-b108-8feedc926605.jpg)
 
