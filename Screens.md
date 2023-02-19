@@ -61,8 +61,7 @@ While game is active, touching center of the screen will bring up _cheat code bu
 
 ![cheatbutton_DOOM](https://user-images.githubusercontent.com/12758516/219933226-064828ea-6925-4823-b3d4-ef24d630e6e1.jpg)
 
-Similarly, long touch brings up _keyboard_ to enter [cheat code]
-(https://doom.fandom.com/wiki/Doom_Cheat_Codes).
+Similarly, long touch brings up _keyboard_ to enter [chear code.](https://doom.fandom.com/wiki/Doom_Cheat_Codes)
 
 ![cheatkbd_DOOM](https://user-images.githubusercontent.com/12758516/219933229-0f779f8a-9e6b-47b9-aecf-9656f8fbb726.jpg)
 
