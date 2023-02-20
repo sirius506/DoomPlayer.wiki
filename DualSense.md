@@ -1,4 +1,3 @@
-## DualSense
 DualSense controller can be used to control LVGL GUI and Doom Game.
 It also supports features listed in below.
 
@@ -8,7 +7,7 @@ It also supports features listed in below.
 
 For controler button operation, refer following tables.
 
-### LVGL GUI
+## LVGL GUI
 
 Buttons are mapped to keyboard input as shown below.
 
@@ -24,7 +23,7 @@ Buttons are mapped to keyboard input as shown below.
 | L1 | LV_KEY_LEFT |
 | R1 | LV_KEY_RIGHT |
 
-### DOOM
+## DOOM
 
 DualSense controller is treated as joystick device and buttons can be used
 as show below table.
