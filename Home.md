@@ -8,3 +8,6 @@ This software uses following open source softwares.
 * [LVGL v8.3.5](https://github.com/lvgl/lvgl/tree/v8.3.5)
 * [dr_flac](https://github.com/mackron/dr_libs)
 * [Fusion](https://github.com/xioTechnologies/Fusion)
+* [FatFs](http://elm-chan.org/fsw/ff/00index_e.html)
+
+USB Host stack is based on STM3 2USB Host Library, but modified to support HID and AUDIO class at same time.
