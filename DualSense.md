@@ -23,6 +23,15 @@ Buttons are mapped to keyboard input as shown below.
 | L1 | LV_KEY_LEFT |
 | R1 | LV_KEY_RIGHT |
 
+Right stick can be used in music player and sound player screen.
+
+| Stick move | Music Player | Sound Player |
+| ---------- | ------------ | ------------ |
+| Up | shows list screen | Zoom up chart |
+| Down | hide list screen | Zoom down chart |
+| Right | N/A | scroll chart |
+| Left | N/A | scroll cahrt |
+
 ## DOOM
 
 DualSense controller is treated as joystick device and buttons can be used
