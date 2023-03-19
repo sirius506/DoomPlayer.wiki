@@ -5,6 +5,8 @@ It also supports features listed in below.
 * Light bar and player LEDs changes its color and blightness while music is playing.
 * While DOOM game mode, Light bar indicates DOOM guy's health status.
 
+When USB audio output through DualSense is selected, Music and sound are played at 48KHz. Sampling rate conversion 48KHz to 44.1KHz is not supported.
+
 For controler button operation, refer following tables.
 
 ## LVGL GUI
