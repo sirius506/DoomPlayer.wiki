@@ -1,11 +1,14 @@
-DualSense controller can be used to control LVGL GUI and Doom Game.
+DUALSHOCK4 and DualSense controller can be used to control LVGL GUI and Doom Game.
 It also supports features listed in below.
 
-* Music/Sound output through Headphone jack. Sound output also generates vibration.
+* Both USB and Bluetooth connections are supported.
+* With USB connection, Music/Sound output through Headphone jack is supported. Sound output also generates vibration.
 * Light bar and player LEDs changes its color and blightness while music is playing.
 * While DOOM game mode, Light bar indicates DOOM guy's health status.
 
 When USB audio output through DualSense is selected, Music and sound are played at 48KHz. Sampling rate conversion 48KHz to 44.1KHz is not supported.
+
+When USB audio output through DUALSHOCK4 is selected, Music and sound are played at 32KHz. Sampling rate conversion is performed, but it simply drops the rate to two third (2/3).
 
 For controler button operation, refer following tables.
 
