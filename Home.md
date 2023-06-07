@@ -1,6 +1,6 @@
 Welcome to the DoomPlayer wiki!
 
-DoomPlayer is DOOM music, sound and game player for STM32H7B3I-DK and STM32F769I-DISCO board. it run on top of FreeRTOS and based on LVGL GUI.
+DoomPlayer is DOOM music, sound and game player for STM32H7B3I-DK and STM32F769I-DISCO board. It runs on top of FreeRTOS and based on LVGL GUI.
 
 This software uses following open source softwares.
 
@@ -9,5 +9,6 @@ This software uses following open source softwares.
 * [dr_flac](https://github.com/mackron/dr_libs)
 * [Fusion](https://github.com/xioTechnologies/Fusion)
 * [FatFs](http://elm-chan.org/fsw/ff/00index_e.html)
+* [BTstack](https://github.com/bluekitchen/btstack)
 
-USB Host stack is based on STM32 USB Host Library, but modified to support HID and AUDIO class at same time.
+USB Host stack is based on STM32 USB Host Library, but modified to support HID and AUDIO class at same time. Bluetooth class support is based on BTstack's implementation.
