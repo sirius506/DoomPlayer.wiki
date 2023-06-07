@@ -1,6 +1,6 @@
 Bluetooth support is available for DUALSHOCK4 and DualSense controllers, only.
 
-# Paring
+# Pairing
 
 If Bluetooth USB dongle is found, below screen is shown and waits for user's choice or controller connection.
 
