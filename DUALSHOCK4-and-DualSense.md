@@ -54,5 +54,5 @@ as show below table.
 | R1 | Next weapon |
 | L2 | Strafe left |
 | R2 | Strafe right |
-| PS | Menu on/ff |
+| PS | Menu on/off |
 | Create | Map on/off |
