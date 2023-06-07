@@ -6,9 +6,9 @@ It also supports features listed in below.
 * Light bar and player LEDs changes its color and blightness while music is playing.
 * While DOOM game mode, Light bar indicates DOOM guy's health status.
 
-When USB audio output through DualSense is selected, Music and sound are played at 48KHz. Sampling rate conversion 48KHz to 44.1KHz is not supported.
+When USB audio output through DualSense is selected, Music and sound are played at 48KHz. Sampling rate conversion 48KHz to 44.1KHz is not supported. Thus, it sounds fast tempo.
 
-When USB audio output through DUALSHOCK4 is selected, Music and sound are played at 32KHz. Sampling rate conversion is performed, but it simply drops the rate to two third (2/3).
+When USB audio output through DUALSHOCK4 is selected, Music and sound are played at 32KHz. Sampling rate conversion is performed, but it simply drops the rate to two third (2/3). That is, 44.1K audio stream becomes 29.4K, but it is played at 32K speed, resulting as somewhat fast tempo.
 
 For controler button operation, refer following tables.
 
