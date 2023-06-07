@@ -18,6 +18,6 @@ When bluetooth HID connection has established, bluetooth icon and battery level 
 
 # Disconnect button
 
-On the Menu screen, Bluetooth button is shown on the screen while bluetooth HID connection is active. By pressing this button, you can disconnect the connection.
+On the Menu screen, Bluetooth button is shown while bluetooth HID connection is active. By pressing this button, you can disconnect the connection.
 
 ![sc002_LVGL](https://github.com/sirius506/DoomPlayer/assets/12758516/3f1182bd-712c-4921-8653-d92ee9d8fd7f)
