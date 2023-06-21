@@ -37,6 +37,15 @@ Right stick can be used in music player and sound player screen.
 | Right | N/A | scroll chart |
 | Left | N/A | scroll cahrt |
 
+Left stick controls volume and LCD brightness.
+
+| Stick move | Effect| 
+| ---------- | ------------ |
+| Up | Increase volume |
+| Down | Decrease volume|
+| Right | Increase brightness |
+| Left | Decrease brightness |
+
 ## DOOM
 
 DualSense controller is treated as joystick device and buttons can be used
@@ -56,3 +65,12 @@ as show below table.
 | R2 | Strafe right |
 | PS | Menu on/off |
 | Create | Map on/off |
+
+Left stick controls volume and LCD brightness.
+
+| Stick move | Effect| 
+| ---------- | ------------ |
+| Up | Increase volume |
+| Down | Decrease volume|
+| Right | Increase brightness |
+| Left | Decrease brightness |
