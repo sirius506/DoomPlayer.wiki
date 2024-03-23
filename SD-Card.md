@@ -21,10 +21,10 @@ Screen and savegames directory is created automatically when necessary.
 ## GameData
 GameData directory must contain following files.
 
-* Config files and imagae files found at [hear](https://github.com/sirius506/DoomPlayer/tree/main/GameData).
-* doom1-music directory. Download FLAC format music pack from [hear](http://sc55.duke4.net/games.php#doom) and name that directory as 'doom1-music'.
-* doom2-music directory. Download FLAC format music pack from [hear](http://sc55.duke4.net/games.php#doom2) and name that directory as 'doom2-music'.
-* tnt-music directory. Download FLAC format music pack from [hear](http://sc55.duke4.net/games.php#doomtnt) and name that directory as 'tnt-music'.
+* Config files and imagae files found at [here](https://github.com/sirius506/DoomPlayer/tree/main/GameData).
+* doom1-music directory. Download FLAC format music pack from [here](http://sc55.duke4.net/games.php#doom) and name that directory as 'doom1-music'.
+* doom2-music directory. Download FLAC format music pack from [here](http://sc55.duke4.net/games.php#doom2) and name that directory as 'doom2-music'.
+* tnt-music directory. Download FLAC format music pack from [here](http://sc55.duke4.net/games.php#doomtnt) and name that directory as 'tnt-music'.
 * Doom WAD file(s)
 
 You need to obtain at least one WAD file by yourself. DOOM1.WAD is known as shareware version and can be download through [this page](https://doomwiki.org/wiki/DOOM1.WAD).
